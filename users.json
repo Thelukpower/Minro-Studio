@@ -101,7 +101,7 @@
     "codes": {}
   },
   "222222222222": {
-    "games": ["above os"],
+    "games": ["above os","blob_2d"],
     "name": "3",
     "passwort": "2",
     "id": "222222222222",
@@ -110,3 +110,4 @@
     "codes": {}
   }
 }
+
